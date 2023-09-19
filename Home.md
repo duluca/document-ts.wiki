@@ -1,3 +1,3 @@
-#DocumentTS Wiki
+# DocumentTS Wiki
 
-Read about [Understanding-DocumentTS](https://github.com/duluca/document-ts/wiki/Understanding-DocumentTS).
+**Project overview:** [Understanding-DocumentTS](https://github.com/duluca/document-ts/wiki/Understanding-DocumentTS)
